@@ -2,7 +2,7 @@
 
 Application web pour explorer les données de deux laboratoires de recherche français : le **CRIL** (Lens) et le **LIRIS** (Lyon).
 
-**Équipe :** Yasmine Sassi · Amine Baik — SAE Bases de Données, IUT
+**Équipe :** Yasmine Sassi · Amine Baik — SAE Bases de Données, faculté des sciences jean perrin
 
 ---
 
