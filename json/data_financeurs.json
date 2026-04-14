@@ -1,0 +1,22 @@
+[
+  {
+    "ID_Financeur": 1,
+    "Nom": "AFD - Agence Française de Développement",
+    "Type": "Institution"
+  },
+  {
+    "ID_Financeur": 2,
+    "Nom": "ANR - Agence Nationale de la Recherche",
+    "Type": "Institution"
+  },
+  {
+    "ID_Financeur": 3,
+    "Nom": "APSE -Association Pour le Sourire d’un Enfant",
+    "Type": "Institution"
+  },
+  {
+    "ID_Financeur": 4,
+    "Nom": "ISED -Institut de Santé Publique du Sénégal",
+    "Type": "Institution"
+  }
+]

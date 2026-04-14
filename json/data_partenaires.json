@@ -1,0 +1,296 @@
+[
+  {
+    "ID_Partenaire": 1,
+    "Nom": "ADP - Aéroport de Paris",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 2,
+    "Nom": "AFD - Agence Française de Développement",
+    "Type": "Institution",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 3,
+    "Nom": "ANR - Agence Nationale de la Recherche",
+    "Type": "Institution",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 4,
+    "Nom": "APSE -Association Pour le Sourire d’un Enfant",
+    "Type": "Institution",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 5,
+    "Nom": "Cédric - Centre d'Etudes et de Recherche en Informatique et Communications",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 6,
+    "Nom": "Centre Inria de Paris",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 7,
+    "Nom": "CEPED - Centre Population et Développement",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 8,
+    "Nom": "Clearsy industriel",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 9,
+    "Nom": "CRBE - Centre de Recherche sur la Biodiversité et l'Environnement",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 10,
+    "Nom": "CRCA - Centre de Recherches sur la Cognition Animale",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 11,
+    "Nom": "CRIStAL - Centre de Recherche en Informatique,Signal, et Automatique de Lille",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 12,
+    "Nom": "Deeplink Medical",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 13,
+    "Nom": "Exakis Nelite",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 14,
+    "Nom": "GREYC - Groupe de Recherche en Informatique, Image et Instrumentation de Caen",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 15,
+    "Nom": "HEUDIASYC - Heuristique et diagnostic des systèmes complexes (UTC)",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 16,
+    "Nom": "HSM - HydroScience Montpellier",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 17,
+    "Nom": "Humboldt-Universität zu Berlin",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 18,
+    "Nom": "I3S - Laboratoire d'Informatique, Signaux et Systèmes de Sophia Antipolis",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 19,
+    "Nom": "INRIA Nancy",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 20,
+    "Nom": "Institut PolyTechnique de Paris",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 21,
+    "Nom": "IRIT - Institut de Recherche en Informatique de Toulouse",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 22,
+    "Nom": "ISED -Institut de Santé Publique du Sénégal",
+    "Type": "Institution",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 23,
+    "Nom": "KAPSDATA",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 24,
+    "Nom": "LaBRI - Laboratoire Bordelais de Recherche en Informatique",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 25,
+    "Nom": "LAMSADE - Laboratoire d'analyse et modélisation de systèmes pour l'aide à la décision",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 26,
+    "Nom": "LIFO - Laboratoire d'Informatique Fondamentale d'Orléans",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 27,
+    "Nom": "LIP6 - Laboratoire de recherche en informatique de Sorbonne Université",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 28,
+    "Nom": "LIPADE - Laboratoire d'Informatique PAris DEscartes",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 29,
+    "Nom": "LIRMM - Laboratoire d’Informatique, de Robotique et de Microélectronique de Montpellier",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 30,
+    "Nom": "LS2N - Laboratoire des Sciences du Numérique de Nantes",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 31,
+    "Nom": "MICS - Laboratoire Modélisation, Information & Systèmes",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 32,
+    "Nom": "MIS - Laboratoire Modélisation, Information & Systèmes",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 33,
+    "Nom": "ORANGE",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 34,
+    "Nom": "PSU - The Pennsylvania State University",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 35,
+    "Nom": "Saint Exupéry - Institut de Recherche Technologique",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 36,
+    "Nom": "SystemX - Institut de Recherche Technologique",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 37,
+    "Nom": "The University of Arizona",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 38,
+    "Nom": "UCLA - University of California at Los Angeles",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 39,
+    "Nom": "ULiège - Université de Liège",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 40,
+    "Nom": "Universität Bayreuth",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 41,
+    "Nom": "Université Paris-Diderot",
+    "Type": "Académique",
+    "Site_web": null,
+    "ID_Pays": 10
+  },
+  {
+    "ID_Partenaire": 42,
+    "Nom": "VITAL - VITAL équipement",
+    "Type": "Entreprise",
+    "Site_web": null,
+    "ID_Pays": 10
+  }
+]

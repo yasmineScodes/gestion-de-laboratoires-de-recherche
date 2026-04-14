@@ -1,0 +1,310 @@
+[
+  {
+    "ID_Edition": 1,
+    "Date": "2023-01-16",
+    "Lieu": "Lyon",
+    "Nom_Conference": "Extraction et Gestion des Connaissances, EGC",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 2,
+    "Date": "2021-11-01",
+    "Lieu": "Washington",
+    "Nom_Conference": "2021 IEEE 33rd International Conference on Tools with Artificial Intelligence (ICTAI)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 3,
+    "Date": "2021-06-22",
+    "Lieu": "Nice",
+    "Nom_Conference": "16èmes Journées Francophones de Programmation par Contraintes (JFPC'21)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 4,
+    "Date": "2015",
+    "Lieu": "Buenos Aires",
+    "Nom_Conference": "24th International Joint Conference on Artificial Intelligence (IJCAI'15)",
+    "ID_Pays": 8
+  },
+  {
+    "ID_Edition": 5,
+    "Date": "2014",
+    "Lieu": "Madeira",
+    "Nom_Conference": "14th European Conference on Logics in Artificial Intelligence (JELIA'14)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 6,
+    "Date": "2014",
+    "Lieu": "Vienna",
+    "Nom_Conference": "14th International Conference on Principles of Knowledge Representation and Reasoning (KR'14)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 7,
+    "Date": "2008",
+    "Lieu": "Amiens",
+    "Nom_Conference": "16ième congrès francophone Reconnaissance des Formes et Intelligence Artificielle (RFIA'08)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 8,
+    "Date": "2007-10",
+    "Lieu": "Montpellier",
+    "Nom_Conference": "International Conference on Concept Lattices and their Applications (CLA07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 9,
+    "Date": "2007-10",
+    "Lieu": "Patras",
+    "Nom_Conference": "The 19th IEEE International Conference on Tools with Artificial Intelligence(ICTAI'07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 10,
+    "Date": "2007-10",
+    "Lieu": "Montpellier",
+    "Nom_Conference": "International Conference on Concept Lattices and their Applications(CLA07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 11,
+    "Date": "2007-10",
+    "Lieu": null,
+    "Nom_Conference": "9th European Conferences on Symbolic and Quantitative Approaches to Reasoning with Uncertainty (ECSQARU'07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 12,
+    "Date": "2007-10",
+    "Lieu": null,
+    "Nom_Conference": "Ninth European Conference on Symbolic and Quantitative Approaches to Reasoning with Uncertainty (ECSQARU'07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 13,
+    "Date": "2007-09",
+    "Lieu": "Resenburg",
+    "Nom_Conference": "1st International Workshop on Advances in Conceptual Knowledge Engineering (ACKE 2007) co-located with the 18th International Conference DEXA'07(ACKE'07)",
+    "ID_Pays": 8
+  },
+  {
+    "ID_Edition": 14,
+    "Date": "2007-09",
+    "Lieu": "Providence",
+    "Nom_Conference": "13th International Conference on Principles and Practice of Constraint Programming(CP'07)",
+    "ID_Pays": 2
+  },
+  {
+    "ID_Edition": 15,
+    "Date": "2007-09",
+    "Lieu": "Regensburg",
+    "Nom_Conference": "9th International Conference on Data Warehousing and Knowledge Discovery(Dawak'07)",
+    "ID_Pays": 8
+  },
+  {
+    "ID_Edition": 16,
+    "Date": "2007-09",
+    "Lieu": null,
+    "Nom_Conference": "Workshop on Symmetry and Constraint Satisfaction Problems - Affiliated to CP(SymCon)",
+    "ID_Pays": 2
+  },
+  {
+    "ID_Edition": 17,
+    "Date": "2007-08",
+    "Lieu": "Las Vegas",
+    "Nom_Conference": "2007 IEEE international conference on Information Reuse and Integration polynomial ones(IEEE-IRI'07)",
+    "ID_Pays": 2
+  },
+  {
+    "ID_Edition": 18,
+    "Date": "2007-08",
+    "Lieu": "Las Vegas",
+    "Nom_Conference": "2007 IEEE International Conference on Information Reuse and Integration(IEEE-IRI'07)",
+    "ID_Pays": 2
+  },
+  {
+    "ID_Edition": 19,
+    "Date": "2007-07",
+    "Lieu": "Vancouver",
+    "Nom_Conference": "22nd Conference on Artificial Intelligence(AAAI'07)",
+    "ID_Pays": 6
+  },
+  {
+    "ID_Edition": 20,
+    "Date": "2007-07",
+    "Lieu": "Zurich",
+    "Nom_Conference": "11th International Conference on Information Visualization(IV'07)",
+    "ID_Pays": 7
+  },
+  {
+    "ID_Edition": 21,
+    "Date": "2007-07",
+    "Lieu": "Whistler",
+    "Nom_Conference": "7th Symposium on Abstraction, Reformulation and Approximation (SARA'07)",
+    "ID_Pays": 6
+  },
+  {
+    "ID_Edition": 22,
+    "Date": "2007-06-05",
+    "Lieu": "INRIA, Domaine de Voluceau, Rocquencourt, Yvelines France",
+    "Nom_Conference": "Troisièmes Journées Francophones de Programmationpar Contraintes (JFPC07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 23,
+    "Date": "2007-06",
+    "Lieu": "Brussels",
+    "Nom_Conference": "The Third International Conference on Integration of AI and OR Techniques 4th International Conference on Integration of AI and OR Techniques in Cons(CPAIOR'07)",
+    "ID_Pays": 4
+  },
+  {
+    "ID_Edition": 24,
+    "Date": "2007-05",
+    "Lieu": null,
+    "Nom_Conference": "The 20th Canadian Conference on Artificial Intelligence(CanAI'07)",
+    "ID_Pays": 6
+  },
+  {
+    "ID_Edition": 25,
+    "Date": "2007-04",
+    "Lieu": "Berlin",
+    "Nom_Conference": "1st International Conference on BioInformatics Research and Development(BIRD'07)",
+    "ID_Pays": 8
+  },
+  {
+    "ID_Edition": 26,
+    "Date": "2007-02",
+    "Lieu": "Clermont-Ferrand",
+    "Nom_Conference": "5th International Conference on Formal Concept Analysis (ICFCA 2007)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 27,
+    "Date": "2007-01",
+    "Lieu": "Hyderabad",
+    "Nom_Conference": "20th International Joint Conference on Artificial Intelligence(IJCAI'07)",
+    "ID_Pays": 7
+  },
+  {
+    "ID_Edition": 28,
+    "Date": "2007-01",
+    "Lieu": "Hyderabad",
+    "Nom_Conference": "International Joint Conference on Artificial Intelligence(IJCAI'07)",
+    "ID_Pays": 7
+  },
+  {
+    "ID_Edition": 29,
+    "Date": "2007-01",
+    "Lieu": "Hammamet",
+    "Nom_Conference": "9th European Conferences on Symbolic and Quantitative Approaches to Reasoning with Uncertainty(ECSQARU'07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 30,
+    "Date": "2007",
+    "Lieu": "Rocquencourt",
+    "Nom_Conference": "3èmes Journées Francophones de Programmation par Contraintes (JFPC'07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 31,
+    "Date": "2007",
+    "Lieu": "Berlin",
+    "Nom_Conference": "Scalable Uncertainty Management(SUM'07)",
+    "ID_Pays": 8
+  },
+  {
+    "ID_Edition": 32,
+    "Date": "2007",
+    "Lieu": "London",
+    "Nom_Conference": "IEEE International Conference on Fuzzy Systems (FUZZ-IEEE'07)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 33,
+    "Date": "2006-12",
+    "Lieu": "Hammamet",
+    "Nom_Conference": "The XIII Congress of International Association for Fuzzy-Set Management and Economy (SIGEF'06)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 34,
+    "Date": "2006-10-19",
+    "Lieu": "Toulouse",
+    "Nom_Conference": "Rencontres Francophones sur la Logique Floue et ses Applications (LFA 2006)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 35,
+    "Date": "2006-10-19",
+    "Lieu": "Toulouse",
+    "Nom_Conference": "Rencontres Francophones sur la Logique Floue et ses Applications (LFA2006)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 36,
+    "Date": "2006-09-11",
+    "Lieu": "Liverpool",
+    "Nom_Conference": "1st International Conference on Computational Models of Argument (COMMA 2006)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 37,
+    "Date": "2006-08-28",
+    "Lieu": "Riva del Garda",
+    "Nom_Conference": "17th European Conference on Artificial Intelligence (ECAI 2006)",
+    "ID_Pays": 12
+  },
+  {
+    "ID_Edition": 38,
+    "Date": "2006-06-02",
+    "Lieu": "Lake District",
+    "Nom_Conference": "Tenth International Conference on Principles of Knowledge Representation and Reasoning",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 39,
+    "Date": "2006-06",
+    "Lieu": null,
+    "Nom_Conference": "INFORSID",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 40,
+    "Date": "2006-06",
+    "Lieu": "Bremen (DE)",
+    "Nom_Conference": "KI 2006 : 29th Annual German Conference on AI",
+    "ID_Pays": 8
+  },
+  {
+    "ID_Edition": 41,
+    "Date": "2006-06",
+    "Lieu": "Nantes",
+    "Nom_Conference": "Semaine de la Connaissance (SdC2006)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 42,
+    "Date": "2006-05-10",
+    "Lieu": "Toulouse",
+    "Nom_Conference": "Journées Francophones Planification, Décision, Apprentissage",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 43,
+    "Date": "2006-05",
+    "Lieu": null,
+    "Nom_Conference": "Conférence d'Apprentissage automatique (CAP-06)",
+    "ID_Pays": 10
+  },
+  {
+    "ID_Edition": 44,
+    "Date": "2006-04-10",
+    "Lieu": "Budapest",
+    "Nom_Conference": "EvoCOP2006",
+    "ID_Pays": 10
+  }
+]

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projet gestion des Laboratoires de recherche</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="bg-grid"></div>
+
+<nav>
+  <div class="nav-logo">Projet gestion des Laboratoires de recherche</div>
+  <div class="nav-links">
+    <a onclick="showAccueil()">Accueil</a>
+    <a href="https://www.cril.univ-artois.fr" target="_blank">CRIL</a>
+    <a href="https://liris.cnrs.fr" target="_blank">LIRIS</a>
+  </div>
+</nav>
+
+<div id="page-accueil">
+  <h1 class="hero-title">
+    Explorez les<br/>
+    <span class="highlight">Laboratoires de recherche</span><br/>
+    de France
+  </h1>
+  <p class="hero-subtitle">
+    Découvrez les chercheurs, projets, publications et conférences
+    des meilleurs laboratoires de recherche.
+  </p>
+  <div class="search-container">
+    <input class="search-box" type="text"
+      placeholder="Rechercher un chercheur, une publication, un projet..."
+      id="global-search" oninput="handleSearch(this.value)" autocomplete="off"/>
+    <span class="search-icon">🔍</span>
+    <div id="search-results"></div>
+  </div>
+  <div class="labs-grid">
+
+    <div class="lab-card cril" onclick="showLabo('cril')">
+      <span class="lab-tag cril">Lens · Hauts-de-France</span>
+      <h2>CRIL</h2>
+      <div class="lab-location">📍 Université d'Artois, Lens — Fondé en 1993</div>
+      <p>Centre de Recherche en Informatique de Lens. Spécialisé dans le raisonnement
+      automatique, la logique computationnelle, la satisfaction de contraintes et
+      l'intelligence artificielle.</p>
+      <div class="lab-stats">
+        <div class="lab-stat"><span class="num" id="cril-chercheurs">91</span><span class="label">Chercheurs</span></div>
+        <div class="lab-stat"><span class="num" id="cril-projets">36</span><span class="label">Projets</span></div>
+        <div class="lab-stat"><span class="num" id="cril-publications">100</span><span class="label">Publications</span></div>
+      </div>
+      <button class="btn-explore">Explorer le labo →</button>
+    </div>
+
+    <div class="lab-card liris" onclick="showLabo('liris')">
+      <span class="lab-tag liris">Lyon · Auvergne-Rhône-Alpes</span>
+      <h2>LIRIS</h2>
+      <div class="lab-location">📍 Université Claude Bernard Lyon 1 — Fondé en 2003</div>
+      <p>Laboratoire d'InfoRmatique en Image et Systèmes d'information. Spécialisé dans
+      la vision par ordinateur, l'apprentissage automatique, la fouille de données et
+      les systèmes distribués.</p>
+      <div class="lab-stats">
+        <div class="lab-stat"><span class="num" id="liris-chercheurs">420</span><span class="label">Chercheurs</span></div>
+        <div class="lab-stat"><span class="num" id="liris-projets">10</span><span class="label">Projets</span></div>
+        <div class="lab-stat"><span class="num" id="liris-publications">100</span><span class="label">Publications</span></div>
+      </div>
+      <button class="btn-explore">Explorer le labo →</button>
+    </div>
+
+  </div>
+</div>
+
+<div id="page-labo">
+  <button class="btn-back" onclick="showAccueil()">← Retour à l'accueil</button>
+  <div class="labo-header">
+    <div class="labo-header-info">
+      <h1 id="labo-nom"></h1>
+      <div class="labo-univ" id="labo-univ"></div>
+    </div>
+    <a id="labo-site" href="#" target="_blank" class="btn-explore"
+      style="background:var(--accent);color:white;flex-shrink:0;align-self:flex-start;margin-top:8px;">
+      🌐 Visiter le site
+    </a>
+  </div>
+  <div class="stats-row" id="stats-row"></div>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('chercheurs',  this)">👨‍🔬 Chercheurs</button>
+    <button class="tab-btn"        onclick="switchTab('projets',      this)">📁 Projets</button>
+    <button class="tab-btn"        onclick="switchTab('publications', this)">📄 Publications</button>
+    <button class="tab-btn"        onclick="switchTab('conferences',  this)">🎤 Conférences</button>
+    <button class="tab-btn"        onclick="switchTab('revues',       this)">📰 Revues</button>
+    <button class="tab-btn"        onclick="switchTab('financeurs',   this)">💰 Financeurs</button>
+    <button class="tab-btn"        onclick="switchTab('partenaires',  this)">🤝 Partenaires</button>
+  </div>
+  <div id="tab-chercheurs"   class="tab-content active"></div>
+  <div id="tab-projets"      class="tab-content"></div>
+  <div id="tab-publications" class="tab-content"></div>
+  <div id="tab-conferences"  class="tab-content"></div>
+  <div id="tab-revues"       class="tab-content"></div>
+  <div id="tab-mots_cles"    class="tab-content"></div>
+  <div id="tab-financeurs"   class="tab-content"></div>
+  <div id="tab-partenaires"  class="tab-content"></div>
+</div>
+
+<div id="popup-chercheur" style="
+    display:none;
+    position:fixed;
+    top:0;left:0;right:0;bottom:0;
+    background:rgba(0,0,0,0.7);
+    z-index:999;
+    justify-content:center;
+    align-items:center;
+">
+  <div style="
+      background:var(--bg2);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:40px;
+      max-width:500px;
+      width:90%;
+      position:relative;
+  ">
+    <button onclick="fermerPopup()" style="
+        position:absolute;top:16px;right:16px;
+        background:none;border:none;
+        color:var(--text2);font-size:1.5rem;
+        cursor:pointer;
+    ">✕</button>
+    <div id="popup-contenu"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

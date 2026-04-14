@@ -1,0 +1,228 @@
+-- Projet SAE - Groupe B - TD2 TP B/C
+-- BAIK Amine – SASSI Yasmine – ZERARGA Haithem – HOURGA Kenza
+
+-- Table UNIVERSITE
+CREATE TABLE UNIVERSITE (
+    ID_Universite BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Adresse VARCHAR(200),
+    Ville VARCHAR(100),
+    Site_web VARCHAR(200)
+);
+
+-- Table PAYS
+CREATE TABLE PAYS (
+    ID_Pays BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL
+);
+
+-- Table STATUT
+CREATE TABLE STATUT (
+    ID_Statut BIGINT PRIMARY KEY,
+    Libelle VARCHAR(50) NOT NULL
+);
+
+-- Table LABORATOIRE
+CREATE TABLE LABORATOIRE (
+    ID_Laboratoire BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Adresse VARCHAR(200),
+    Ville VARCHAR(100),
+    Code_postal VARCHAR(10),
+    Site_web VARCHAR(200),
+    Telephone VARCHAR(20),
+    Date_creation DATE,
+    ID_Universite BIGINT NOT NULL,
+    FOREIGN KEY (ID_Universite) REFERENCES UNIVERSITE(ID_Universite)
+);
+
+-- Table CHERCHEUR
+
+CREATE TABLE CHERCHEUR (
+    ID_Chercheur BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Prenom VARCHAR(100) NOT NULL,
+    Email VARCHAR(150) UNIQUE,
+    Titre VARCHAR(150),
+    Specialite VARCHAR(255),
+    Page_web VARCHAR(200)
+);
+
+-- Table PROJET
+CREATE TABLE PROJET (
+    ID_Projet BIGINT PRIMARY KEY,
+    Titre VARCHAR(200) NOT NULL,
+    Description TEXT,
+    Date_debut DATE NOT NULL,
+    Date_fin DATE,
+    ID_Statut BIGINT NOT NULL,
+    FOREIGN KEY (ID_Statut) REFERENCES STATUT(ID_Statut)
+);
+
+-- Table THEME
+CREATE TABLE THEME (
+    ID_Theme BIGINT PRIMARY KEY,
+    Intitule VARCHAR(100) NOT NULL,
+    Description TEXT
+);
+
+-- Table MOTS_CLES
+CREATE TABLE MOTS_CLES (
+    ID_MotCle BIGINT PRIMARY KEY,
+    Libelle VARCHAR(100) NOT NULL
+);
+
+-- Table FINANCEUR
+CREATE TABLE FINANCEUR (
+    ID_Financeur BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Type VARCHAR(50)
+);
+
+-- Table REVUE
+CREATE TABLE REVUE (
+    ID_Revue BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Editeur VARCHAR(100),
+    Impact_factor FLOAT,
+    Site_web VARCHAR(200)
+);
+
+-- Table PUBLICATION
+CREATE TABLE PUBLICATION (
+    ID_Publication BIGINT PRIMARY KEY,
+    Titre VARCHAR(200) NOT NULL,
+    Date_publication DATE NOT NULL,
+    Type VARCHAR(50),
+    Lien_url VARCHAR(200),
+    Resume TEXT,
+    ID_Revue BIGINT,
+    FOREIGN KEY (ID_Revue) REFERENCES REVUE(ID_Revue)
+);
+
+-- Table CONFERENCE
+CREATE TABLE CONFERENCE (
+    ID_Conference BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Site_web VARCHAR(200)
+);
+
+-- Table EDITION
+CREATE TABLE EDITION (
+    ID_Edition BIGINT PRIMARY KEY,
+    Date DATE NOT NULL,
+    Lieu VARCHAR(100),
+    ID_Conference BIGINT NOT NULL,
+    ID_Pays BIGINT NOT NULL,
+    FOREIGN KEY (ID_Conference) REFERENCES CONFERENCE(ID_Conference),
+    FOREIGN KEY (ID_Pays) REFERENCES PAYS(ID_Pays)
+);
+
+-- Table PARTENAIRE
+CREATE TABLE PARTENAIRE (
+    ID_Partenaire BIGINT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Type VARCHAR(50),
+    Site_web VARCHAR(200),
+    ID_Pays BIGINT NOT NULL,
+    FOREIGN KEY (ID_Pays) REFERENCES PAYS(ID_Pays)
+);
+
+-- EMPLOIE (LABORATOIRE - CHERCHEUR) : (1,N) - (1,1)
+CREATE TABLE EMPLOIE (
+    ID_Chercheur BIGINT NOT NULL,
+    ID_Laboratoire BIGINT NOT NULL,
+    Date_debut DATE,
+    Date_fin DATE,
+    PRIMARY KEY (ID_Chercheur, ID_Laboratoire),
+    FOREIGN KEY (ID_Chercheur) REFERENCES CHERCHEUR(ID_Chercheur),
+    FOREIGN KEY (ID_Laboratoire) REFERENCES LABORATOIRE(ID_Laboratoire)
+);
+
+-- PARTICIPE (CHERCHEUR - PROJET) : (0,N) - (1,N)
+CREATE TABLE PARTICIPE (
+    ID_Chercheur BIGINT NOT NULL,
+    ID_Projet BIGINT NOT NULL,
+    Role VARCHAR(50),
+    Date_debut DATE,
+    Date_fin DATE,
+    PRIMARY KEY (ID_Chercheur, ID_Projet),
+    FOREIGN KEY (ID_Chercheur) REFERENCES CHERCHEUR(ID_Chercheur),
+    FOREIGN KEY (ID_Projet) REFERENCES PROJET(ID_Projet)
+);
+
+-- PORTE_SUR (PROJET - THEME) : (1,N) - (0,N)
+CREATE TABLE PORTE_SUR (
+    ID_Projet BIGINT NOT NULL,
+    ID_Theme BIGINT NOT NULL,
+    PRIMARY KEY (ID_Projet, ID_Theme),
+    FOREIGN KEY (ID_Projet) REFERENCES PROJET(ID_Projet),
+    FOREIGN KEY (ID_Theme) REFERENCES THEME(ID_Theme)
+);
+
+-- PRODUIT (PROJET - PUBLICATION) : (0,N) - (0,N)
+CREATE TABLE PRODUIT (
+    ID_Projet BIGINT NOT NULL,
+    ID_Publication BIGINT NOT NULL,
+    PRIMARY KEY (ID_Projet, ID_Publication),
+    FOREIGN KEY (ID_Projet) REFERENCES PROJET(ID_Projet),
+    FOREIGN KEY (ID_Publication) REFERENCES PUBLICATION(ID_Publication)
+);
+
+-- AUTEUR (CHERCHEUR - PUBLICATION) : (0,N) - (1,N)
+CREATE TABLE AUTEUR (
+    ID_Chercheur BIGINT NOT NULL,
+    ID_Publication BIGINT NOT NULL,
+    Ordre_auteur INT,
+    PRIMARY KEY (ID_Chercheur, ID_Publication),
+    FOREIGN KEY (ID_Chercheur) REFERENCES CHERCHEUR(ID_Chercheur),
+    FOREIGN KEY (ID_Publication) REFERENCES PUBLICATION(ID_Publication)
+);
+
+-- PRESENTE_A (PUBLICATION - EDITION) : (0,N) - (0,N)
+CREATE TABLE PRESENTE_A (
+    ID_Publication BIGINT NOT NULL,
+    ID_Edition BIGINT NOT NULL,
+    PRIMARY KEY (ID_Publication, ID_Edition),
+    FOREIGN KEY (ID_Publication) REFERENCES PUBLICATION(ID_Publication),
+    FOREIGN KEY (ID_Edition) REFERENCES EDITION(ID_Edition)
+);
+
+-- FINANCER (FINANCEUR - PROJET) : (0,N) - (0,N)
+CREATE TABLE FINANCER (
+    ID_Projet BIGINT NOT NULL,
+    ID_Financeur BIGINT NOT NULL,
+    Montant FLOAT,
+    Date_debut DATE,
+    Date_fin DATE,
+    PRIMARY KEY (ID_Projet, ID_Financeur),
+    FOREIGN KEY (ID_Projet) REFERENCES PROJET(ID_Projet),
+    FOREIGN KEY (ID_Financeur) REFERENCES FINANCEUR(ID_Financeur)
+);
+
+-- DECRIT (PUBLICATION - MOTS_CLES) : (0,N) - (0,N)
+CREATE TABLE DECRIT (
+    ID_Publication BIGINT NOT NULL,
+    ID_MotCle BIGINT NOT NULL,
+    PRIMARY KEY (ID_Publication, ID_MotCle),
+    FOREIGN KEY (ID_Publication) REFERENCES PUBLICATION(ID_Publication),
+    FOREIGN KEY (ID_MotCle) REFERENCES MOTS_CLES(ID_MotCle)
+);
+
+-- COLLABORATION (LABORATOIRE - PARTENAIRE) : (0,N) - (0,N)
+CREATE TABLE COLLABORATION (
+    ID_Laboratoire BIGINT NOT NULL,
+    ID_Partenaire BIGINT NOT NULL,
+    PRIMARY KEY (ID_Laboratoire, ID_Partenaire),
+    FOREIGN KEY (ID_Laboratoire) REFERENCES LABORATOIRE(ID_Laboratoire),
+    FOREIGN KEY (ID_Partenaire) REFERENCES PARTENAIRE(ID_Partenaire)
+);
+
+-- CITE (PUBLICATION - PUBLICATION) : relation réflexive (0,N) - (0,N)
+/*CREATE TABLE CITE (
+    ID_Publication_Source BIGINT NOT NULL,
+    ID_Publication_Cible BIGINT NOT NULL,
+    PRIMARY KEY (ID_Publication_Source, ID_Publication_Cible),
+    FOREIGN KEY (ID_Publication_Source) REFERENCES PUBLICATION(ID_Publication),
+    FOREIGN KEY (ID_Publication_Cible) REFERENCES PUBLICATION(ID_Publication)
+);*/

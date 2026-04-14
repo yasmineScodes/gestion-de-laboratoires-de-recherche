@@ -1,0 +1,622 @@
+[
+  {
+    "ID_Chercheur": 5,
+    "ID_Publication": 1,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 57,
+    "ID_Publication": 1,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 58,
+    "ID_Publication": 1,
+    "Ordre_auteur": 5
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 1,
+    "Ordre_auteur": 6
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 2,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 3,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 4,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 4,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 5,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 5,
+    "Ordre_auteur": 5
+  },
+  {
+    "ID_Chercheur": 27,
+    "ID_Publication": 6,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 6,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 6,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 27,
+    "ID_Publication": 7,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 7,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 7,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 27,
+    "ID_Publication": 8,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 8,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 8,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 9,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 9,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 11,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 12,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 12,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 25,
+    "ID_Publication": 14,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 16,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 17,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 19,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 19,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 20,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 20,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 21,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 21,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 98,
+    "ID_Publication": 21,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 5,
+    "ID_Publication": 23,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 51,
+    "ID_Publication": 23,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 24,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 25,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 27,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 27,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 28,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 29,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 31,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 31,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 98,
+    "ID_Publication": 31,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 25,
+    "ID_Publication": 32,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 32,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 33,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 34,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 34,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 98,
+    "ID_Publication": 34,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 37,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 37,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 60,
+    "ID_Publication": 38,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 79,
+    "ID_Publication": 38,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 39,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 39,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 40,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 41,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 14,
+    "ID_Publication": 42,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 46,
+    "ID_Publication": 42,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 42,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 43,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 44,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 44,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 98,
+    "ID_Publication": 44,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 46,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 48,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 50,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 50,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 98,
+    "ID_Publication": 50,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 51,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 46,
+    "ID_Publication": 51,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 52,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 52,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 53,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 54,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 54,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 25,
+    "ID_Publication": 55,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 55,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 55,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 57,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 57,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 58,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 88,
+    "ID_Publication": 58,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 60,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 61,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 61,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 9,
+    "ID_Publication": 65,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 27,
+    "ID_Publication": 66,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 56,
+    "ID_Publication": 66,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 66,
+    "Ordre_auteur": 5
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 67,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 68,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 68,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 36,
+    "ID_Publication": 72,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 76,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 46,
+    "ID_Publication": 76,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 77,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 78,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 79,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 80,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 98,
+    "ID_Publication": 80,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 81,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 81,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 82,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 72,
+    "ID_Publication": 83,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 82,
+    "ID_Publication": 83,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 46,
+    "ID_Publication": 85,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 85,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 14,
+    "ID_Publication": 85,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 86,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 98,
+    "ID_Publication": 86,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 8,
+    "ID_Publication": 87,
+    "Ordre_auteur": 2
+  },
+  {
+    "ID_Chercheur": 27,
+    "ID_Publication": 90,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 60,
+    "ID_Publication": 90,
+    "Ordre_auteur": 4
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 90,
+    "Ordre_auteur": 5
+  },
+  {
+    "ID_Chercheur": 25,
+    "ID_Publication": 93,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 62,
+    "ID_Publication": 93,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 25,
+    "ID_Publication": 94,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 27,
+    "ID_Publication": 95,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 69,
+    "ID_Publication": 95,
+    "Ordre_auteur": 3
+  },
+  {
+    "ID_Chercheur": 25,
+    "ID_Publication": 96,
+    "Ordre_auteur": 1
+  },
+  {
+    "ID_Chercheur": 25,
+    "ID_Publication": 97,
+    "Ordre_auteur": 1
+  }
+]

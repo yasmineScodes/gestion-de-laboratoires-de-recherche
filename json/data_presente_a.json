@@ -1,0 +1,246 @@
+[
+  {
+    "ID_Publication": 1,
+    "ID_Edition": 1
+  },
+  {
+    "ID_Publication": 3,
+    "ID_Edition": 2
+  },
+  {
+    "ID_Publication": 4,
+    "ID_Edition": 3
+  },
+  {
+    "ID_Publication": 6,
+    "ID_Edition": 4
+  },
+  {
+    "ID_Publication": 7,
+    "ID_Edition": 5
+  },
+  {
+    "ID_Publication": 8,
+    "ID_Edition": 6
+  },
+  {
+    "ID_Publication": 9,
+    "ID_Edition": 7
+  },
+  {
+    "ID_Publication": 13,
+    "ID_Edition": 8
+  },
+  {
+    "ID_Publication": 14,
+    "ID_Edition": 9
+  },
+  {
+    "ID_Publication": 15,
+    "ID_Edition": 10
+  },
+  {
+    "ID_Publication": 16,
+    "ID_Edition": 11
+  },
+  {
+    "ID_Publication": 17,
+    "ID_Edition": 12
+  },
+  {
+    "ID_Publication": 18,
+    "ID_Edition": 13
+  },
+  {
+    "ID_Publication": 19,
+    "ID_Edition": 14
+  },
+  {
+    "ID_Publication": 21,
+    "ID_Edition": 14
+  },
+  {
+    "ID_Publication": 22,
+    "ID_Edition": 15
+  },
+  {
+    "ID_Publication": 23,
+    "ID_Edition": 16
+  },
+  {
+    "ID_Publication": 24,
+    "ID_Edition": 14
+  },
+  {
+    "ID_Publication": 25,
+    "ID_Edition": 17
+  },
+  {
+    "ID_Publication": 26,
+    "ID_Edition": 18
+  },
+  {
+    "ID_Publication": 28,
+    "ID_Edition": 19
+  },
+  {
+    "ID_Publication": 30,
+    "ID_Edition": 20
+  },
+  {
+    "ID_Publication": 29,
+    "ID_Edition": 19
+  },
+  {
+    "ID_Publication": 31,
+    "ID_Edition": 19
+  },
+  {
+    "ID_Publication": 32,
+    "ID_Edition": 21
+  },
+  {
+    "ID_Publication": 33,
+    "ID_Edition": 19
+  },
+  {
+    "ID_Publication": 34,
+    "ID_Edition": 22
+  },
+  {
+    "ID_Publication": 35,
+    "ID_Edition": 22
+  },
+  {
+    "ID_Publication": 36,
+    "ID_Edition": 22
+  },
+  {
+    "ID_Publication": 37,
+    "ID_Edition": 22
+  },
+  {
+    "ID_Publication": 38,
+    "ID_Edition": 22
+  },
+  {
+    "ID_Publication": 39,
+    "ID_Edition": 22
+  },
+  {
+    "ID_Publication": 40,
+    "ID_Edition": 22
+  },
+  {
+    "ID_Publication": 41,
+    "ID_Edition": 23
+  },
+  {
+    "ID_Publication": 43,
+    "ID_Edition": 24
+  },
+  {
+    "ID_Publication": 45,
+    "ID_Edition": 24
+  },
+  {
+    "ID_Publication": 47,
+    "ID_Edition": 25
+  },
+  {
+    "ID_Publication": 49,
+    "ID_Edition": 26
+  },
+  {
+    "ID_Publication": 50,
+    "ID_Edition": 27
+  },
+  {
+    "ID_Publication": 51,
+    "ID_Edition": 27
+  },
+  {
+    "ID_Publication": 52,
+    "ID_Edition": 28
+  },
+  {
+    "ID_Publication": 53,
+    "ID_Edition": 27
+  },
+  {
+    "ID_Publication": 54,
+    "ID_Edition": 29
+  },
+  {
+    "ID_Publication": 55,
+    "ID_Edition": 21
+  },
+  {
+    "ID_Publication": 58,
+    "ID_Edition": 30
+  },
+  {
+    "ID_Publication": 60,
+    "ID_Edition": 12
+  },
+  {
+    "ID_Publication": 64,
+    "ID_Edition": 31
+  },
+  {
+    "ID_Publication": 65,
+    "ID_Edition": 32
+  },
+  {
+    "ID_Publication": 67,
+    "ID_Edition": 33
+  },
+  {
+    "ID_Publication": 69,
+    "ID_Edition": 34
+  },
+  {
+    "ID_Publication": 70,
+    "ID_Edition": 35
+  },
+  {
+    "ID_Publication": 72,
+    "ID_Edition": 34
+  },
+  {
+    "ID_Publication": 75,
+    "ID_Edition": 36
+  },
+  {
+    "ID_Publication": 82,
+    "ID_Edition": 37
+  },
+  {
+    "ID_Publication": 90,
+    "ID_Edition": 38
+  },
+  {
+    "ID_Publication": 91,
+    "ID_Edition": 39
+  },
+  {
+    "ID_Publication": 93,
+    "ID_Edition": 40
+  },
+  {
+    "ID_Publication": 97,
+    "ID_Edition": 41
+  },
+  {
+    "ID_Publication": 98,
+    "ID_Edition": 42
+  },
+  {
+    "ID_Publication": 99,
+    "ID_Edition": 43
+  },
+  {
+    "ID_Publication": 100,
+    "ID_Edition": 44
+  }
+]
